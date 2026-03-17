@@ -20,8 +20,8 @@
 ## Current Projects
 
 - **[LifeSheet](https://github.com/alinzm/lifesheet)** — Auto time tracking to Google Sheets. Combines ActivityWatch app usage with Claude Code session logging. Zero manual input.
-- **[ViralDeck](https://github.com/alinzm/ViralDeck)** — Track when your short-form videos go viral across TikTok, YouTube Shorts, and Instagram Reels. SaaS dashboard for UGC creators.
-- **[SaaS Starter](https://github.com/alinzm/saas-starter)** — Production-ready SaaS boilerplate with auth, billing, teams, and more. Next.js 15, tRPC, Drizzle, Stripe, Better Auth.
+- **[Open Accelerator](https://github.com/alinzm/Open-Accelerator)** — An open-source startup playbook for founders.
+- **[YouTube Wall](https://github.com/alinzm/youtube-wall)** — YouTube video wall display.
 
 ## What I'm Working On
 
